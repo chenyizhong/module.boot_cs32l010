@@ -1,0 +1,4 @@
+erase 0x00000000
+loadfile /Users/qs/Desktop/Demo/3_CS32L010F8_IIC_OTA/CS32L010_IIC_IAP_Project/build/Debug/CS32L010_IIC_IAP_Project.bin 0x00000000
+r
+qc
